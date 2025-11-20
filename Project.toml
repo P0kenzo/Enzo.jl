@@ -1,0 +1,7 @@
+name = "Enzo"
+uuid = "e762d90b-7c57-4329-8e8c-e804119a5fc8"
+authors = ["P0kenzo <enzovignaud@yahoo.com>"]
+version = "0.0.1"
+
+[compat]
+julia = "1.10"
